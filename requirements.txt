@@ -1,0 +1,51 @@
+# ── Web framework & WebSocket ──────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+python-multipart==0.0.9
+
+# ── LLM ────────────────────────────────────────────────────────────────────────
+openai==1.30.1          # GPT-4o  (free $5 credit on sign-up)
+anthropic==0.26.0       # Claude  (alternative — comment out if using OpenAI)
+
+# ── Speech-to-Text ─────────────────────────────────────────────────────────────
+# Option A: OpenAI Whisper API  (uses your OpenAI key — no extra sign-up)
+# Option B: faster-whisper (runs 100% locally, no API key needed)
+faster-whisper==1.0.2
+
+# ── Text-to-Speech ─────────────────────────────────────────────────────────────
+# Option A: gTTS  (Google TTS — completely free, no key)
+gTTS==2.5.1
+# Option B: pyttsx3 (offline TTS)
+pyttsx3==2.90
+
+# ── Database ───────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+alembic==1.13.1
+aiosqlite==0.20.0       # SQLite for local dev (no Postgres install needed)
+asyncpg==0.29.0         # Postgres for production (optional)
+
+# ── Cache / Session store ──────────────────────────────────────────────────────
+redis==5.0.4            # Optional: only needed for Redis-backed memory (bonus)
+
+# ── Audio processing ───────────────────────────────────────────────────────────
+soundfile==0.12.1
+numpy==1.26.4
+pydub==0.25.1
+
+# ── Telephony ──────────────────────────────────────────────────────────────────
+twilio==9.0.5           # Free trial gives $15 credit
+
+# ── Language detection ─────────────────────────────────────────────────────────
+langdetect==1.0.9
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+httpx==0.27.0
+structlog==24.1.0       # Structured logging for latency traces
+rich==13.7.1            # Pretty console output
+schedule==1.2.2         # Campaign scheduler
+pytest==8.2.0
+pytest-asyncio==0.23.7
